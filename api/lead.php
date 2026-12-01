@@ -84,8 +84,8 @@ if ($GHL_CF_BRIEF_CONTACT !== '') {
 // IDs de campo nao sao segredo; gbraid/wbraid podem vir do config.php ($GHL_CF_GBRAID/$GHL_CF_WBRAID).
 $ATTR_CF = [
   'gclid'        => '8kQHqkL9Ct8oQ2LNzL0e',
-  'gbraid'       => isset($GHL_CF_GBRAID) ? $GHL_CF_GBRAID : (getenv('GHL_CF_GBRAID') ?: '__CF_GBRAID__'),
-  'wbraid'       => isset($GHL_CF_WBRAID) ? $GHL_CF_WBRAID : (getenv('GHL_CF_WBRAID') ?: '__CF_WBRAID__'),
+  'gbraid'       => isset($GHL_CF_GBRAID) ? $GHL_CF_GBRAID : (getenv('GHL_CF_GBRAID') ?: 'FPAW66cV50iSrSvPK9KJ'),
+  'wbraid'       => isset($GHL_CF_WBRAID) ? $GHL_CF_WBRAID : (getenv('GHL_CF_WBRAID') ?: 'D8BxEJPWEgeI6oezHZ9s'),
   'utm_source'   => 'C1rYZ0Ls2gnLix6pxodr',
   'utm_medium'   => 'sHss9hAI4B565oILvEhG',
   'utm_campaign' => 'E3TT5sG9JpSumnUvHHvU',
